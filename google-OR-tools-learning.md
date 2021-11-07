@@ -1,0 +1,25 @@
+# 声明一个求解器
+## 库声明
+from linear_solver import pywraplp
+## 解释器实例
+s =  pywraplp.Solver(Name,pywraplp.Solver.Type)
+
+其中：
+
+    Name：求解器的名称，如"glop"
+    Type : 
+          1. GLOP_LINEAR_PROGRAMMING
+          1. GLP_LINEAR_PROGRAMMING
+          1. GLPk_LINEAR_PROGRAMMING
+          1. SULUM_LINEAR_PROGRAMMING
+          1. GUROBI_LINEAR_PROGRAMMING
+          1. CPLEX_LINEAR_PROGRAMMING
+          1. SCIP_MIXED_INTEGER_LINEAR_PROGRAMMING
+          1. GLPk_MIXED_INTEGER_LINEAR_PROGRAMMING
+          1. CBC_MIXED_INTEGER_LINEAR_PROGRAMMING
+          1. GLPk_MIXED_INTEGER_LINEAR_PROGRAMMING
+          1. GLPk_MIXED_INTEGER_LINEAR_PROGRAMMING
+          1. GLPk_MIXED_INTEGER_LINEAR_PROGRAMMING
+          1. GLPk_MIXED_INTEGER_LINEAR_PROGRAMMING
+          1. GLPk_MIXED_INTEGER_LINEAR_PROGRAMMING
+
