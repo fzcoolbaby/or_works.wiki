@@ -35,6 +35,9 @@ var = s.IntVar(1,19,"var")
 x = [s.NumVar(1,19"") for _ in range(10))]
 ### 声明一个决策变量矩阵，矩阵规模为10*10
 x = [s.NumVar(1,19,"") for _ in range(10) for _ in range(10)]
+### 声明一个决策变量，且范围为无穷大到无穷小
+x = s.NumVar(-s.**_infinity_**(),s.**_infinity_**(),"infinity_var")
+
 
 ## 声明约束条件
 s.Add()
