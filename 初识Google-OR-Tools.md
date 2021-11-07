@@ -55,3 +55,24 @@ s.Sum(var1)
 var2 = [s.NumVar(1,10,"") for _ in range(10) for _ in range(3)]
 
 s.Sum(var2[i][j] for i in range(10) for j in range(3))
+
+## 声明目标函数
+s.Minimize()
+
+s.Maximize()
+
+## 解释器调用
+rc = s.Solve()
+
+状态
+1. OPTIMAL
+2. FEASIBLE
+3. INFEASIBLE
+4. UNBOUNDED
+5. ABNORMAL
+6. NOT_SOLVED
+
+### 最有值
+
+value = s.Objective().Value()
+var_value = var.SolutionValue()
