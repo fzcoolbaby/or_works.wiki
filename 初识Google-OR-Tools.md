@@ -3,6 +3,7 @@
 from linear_solver import pywraplp
 ## 解释器实例
 s =  pywraplp.Solver(Name,pywraplp.Solver.Type)
+
 s1 = pywraplp.Solver("glop",pywraplp.Solver.CBC_MIXED_INTEGER_LINEAR_PROGRAMMING)
 
 其中：
