@@ -75,7 +75,8 @@ rc = s.Solve()
 5. ABNORMAL
 6. NOT_SOLVED
 
-### 最有值
+### 最优值
 
 value = s.Objective().Value()
+
 var_value = var.SolutionValue()
