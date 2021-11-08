@@ -75,7 +75,7 @@ rc = s.Solve()
 5. ABNORMAL
 6. NOT_SOLVED
 
-### 最优值
+## 最优值
 
 value = s.Objective().Value()
 
